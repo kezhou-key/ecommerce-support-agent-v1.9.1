@@ -1,0 +1,5661 @@
+[
+  {
+    "id": "DD2026111001001",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "无线降噪耳机",
+    "shop_name": "曜声音频旗舰店",
+    "category": "数码配件",
+    "sku": "云雾白 / 标准版",
+    "icon": "headphones",
+    "product_aliases": [
+      "耳机",
+      "无线耳机",
+      "降噪耳机"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 45900,
+    "subtotal_cents": 45900,
+    "promotion_cents": 5000,
+    "coupon_cents": 2000,
+    "freight_cents": 0,
+    "amount_due_cents": 38900,
+    "paid_cents": 38900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611101001",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-10T15:30:00+08:00",
+    "paid_at": "2026-11-10T15:33:00+08:00",
+    "promised_ship_at": "2026-11-12T15:33:00+08:00",
+    "shipped_at": "2026-11-11T09:33:00+08:00",
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0000A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110100001",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T09:33:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T16:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-12T01:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输延迟",
+            "detail": "双11高峰运输时效延长，包裹已发往上海分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111601002",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "轻量羽绒服",
+    "shop_name": "山野服饰旗舰店",
+    "category": "服饰",
+    "sku": "岩灰 / L",
+    "icon": "jacket",
+    "product_aliases": [
+      "羽绒服"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 69900,
+    "subtotal_cents": 69900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 69900,
+    "paid_cents": 69900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611161002",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-16T12:23:00+08:00",
+    "paid_at": "2026-11-16T12:26:00+08:00",
+    "promised_ship_at": "2026-11-18T12:26:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111201003",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "手冲咖啡壶",
+    "shop_name": "器物生活家居店",
+    "category": "家居",
+    "sku": "600ml / 磨砂黑",
+    "icon": "kettle",
+    "product_aliases": [
+      "咖啡壶",
+      "手冲壶"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 18900,
+    "subtotal_cents": 18900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 18900,
+    "paid_cents": 18900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611121003",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-12T09:16:00+08:00",
+    "paid_at": "2026-11-12T09:19:00+08:00",
+    "promised_ship_at": "2026-11-14T09:19:00+08:00",
+    "shipped_at": "2026-11-13T03:19:00+08:00",
+    "signed_at": "2026-11-15T06:19:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0002A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261112100003",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-15T06:19:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-13T03:19:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T10:19:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-15T02:19:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-15T06:19:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26111210003",
+      "amount_cents": 18900,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-15T18:19:00+08:00",
+      "approved_at": "2026-11-15T22:19:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26111210003",
+      "status": "退款处理中",
+      "reason": "壶嘴接缝渗水",
+      "created_at": "2026-11-15T18:19:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111701004",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "便携充电宝",
+    "shop_name": "弧光数码专营店",
+    "category": "数码配件",
+    "sku": "10000mAh / 米白",
+    "icon": "battery",
+    "product_aliases": [
+      "充电宝"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 12900,
+    "subtotal_cents": 12900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 12900,
+    "paid_cents": 12900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611171004",
+    "status": "out_for_delivery",
+    "status_label": "派送中",
+    "created_at": "2026-11-17T06:09:00+08:00",
+    "paid_at": "2026-11-17T06:12:00+08:00",
+    "promised_ship_at": "2026-11-19T06:12:00+08:00",
+    "shipped_at": "2026-11-18T00:12:00+08:00",
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0003A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261117100004",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "派送中",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-18T00:12:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T07:12:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110301005",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "个人尺寸定制窗帘",
+    "shop_name": "素居软装定制店",
+    "category": "定制商品",
+    "sku": "宽2.8米×高2.6米 / 亚麻灰",
+    "icon": "curtain",
+    "product_aliases": [
+      "窗帘",
+      "定制窗帘"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 86000,
+    "subtotal_cents": 86000,
+    "promotion_cents": 0,
+    "coupon_cents": 2000,
+    "freight_cents": 0,
+    "amount_due_cents": 84000,
+    "paid_cents": 84000,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611031005",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T13:02:00+08:00",
+    "paid_at": "2026-11-03T13:05:00+08:00",
+    "promised_ship_at": "2026-11-05T13:05:00+08:00",
+    "shipped_at": "2026-11-04T07:05:00+08:00",
+    "signed_at": "2026-11-06T10:05:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": true,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0004A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103100005",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-06T10:05:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-04T07:05:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T14:05:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-06T06:05:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-06T10:05:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110801006",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "跑步运动鞋",
+    "shop_name": "动线运动旗舰店",
+    "category": "服饰",
+    "sku": "雾蓝 / 42",
+    "icon": "shoe",
+    "product_aliases": [
+      "运动鞋",
+      "跑鞋"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 36900,
+    "subtotal_cents": 36900,
+    "promotion_cents": 5000,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 31900,
+    "paid_cents": 31900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611081006",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-08T09:55:00+08:00",
+    "paid_at": "2026-11-08T09:58:00+08:00",
+    "promised_ship_at": "2026-11-10T09:58:00+08:00",
+    "shipped_at": "2026-11-09T03:58:00+08:00",
+    "signed_at": "2026-11-11T06:58:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0005A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108100006",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-11T06:58:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T03:58:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T10:58:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T02:58:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-11T06:58:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110601007",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "恒温电热水壶",
+    "shop_name": "器物生活家居店",
+    "category": "家电",
+    "sku": "1.5L / 奶油白",
+    "icon": "kettle",
+    "product_aliases": [
+      "水壶",
+      "电热水壶"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 22900,
+    "subtotal_cents": 22900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 22900,
+    "paid_cents": 22900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611061007",
+    "status": "return_in_transit",
+    "status_label": "退货运输中",
+    "created_at": "2026-11-06T06:48:00+08:00",
+    "paid_at": "2026-11-06T06:51:00+08:00",
+    "promised_ship_at": "2026-11-08T06:51:00+08:00",
+    "shipped_at": "2026-11-07T00:51:00+08:00",
+    "signed_at": "2026-11-09T03:51:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0006A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106100007",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-09T03:51:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-07T00:51:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T07:51:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-08T23:51:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-09T03:51:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      },
+      {
+        "id": "PK0006R",
+        "carrier": "顺丰速运",
+        "tracking_number": "SFR26111710007",
+        "kind": "return",
+        "kind_label": "寄回包裹",
+        "status": "退货运输中",
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T19:30:00+08:00",
+            "status": "已揽收",
+            "detail": "退货包裹已由收件地揽收",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-18T13:30:00+08:00",
+            "status": "运输中",
+            "detail": "退货包裹正在运往商家苏州退货仓",
+            "location": "运输途中"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110610007",
+      "amount_cents": 22900,
+      "channel": "原支付银行卡",
+      "status": "等待退货验收",
+      "requested_at": "2026-11-09T15:51:00+08:00",
+      "approved_at": "2026-11-09T19:51:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "打款后参考1至5个工作日，具体以渠道记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110610007",
+      "status": "待商家收货",
+      "reason": "加热后无法自动断电",
+      "created_at": "2026-11-09T15:51:00+08:00",
+      "return_received_at": null
+    }
+  },
+  {
+    "id": "DD2026102901008",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "纯棉床品四件套",
+    "shop_name": "素居家纺旗舰店",
+    "category": "家居",
+    "sku": "1.8米床 / 奶油杏",
+    "icon": "bed",
+    "product_aliases": [
+      "床品",
+      "四件套"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 32900,
+    "subtotal_cents": 32900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 32900,
+    "paid_cents": 32900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610291008",
+    "status": "refunded",
+    "status_label": "退款已到账",
+    "created_at": "2026-10-29T13:41:00+08:00",
+    "paid_at": "2026-10-29T13:44:00+08:00",
+    "promised_ship_at": "2026-10-31T13:44:00+08:00",
+    "shipped_at": "2026-10-30T07:44:00+08:00",
+    "signed_at": "2026-11-01T10:44:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0007A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029100008",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-01T10:44:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-30T07:44:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T14:44:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-01T06:44:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-01T10:44:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26102910008",
+      "amount_cents": 32900,
+      "channel": "平台余额",
+      "status": "已到账",
+      "requested_at": "2026-11-01T22:44:00+08:00",
+      "approved_at": "2026-11-02T02:44:00+08:00",
+      "completed_at": "2026-11-18T09:30:00+08:00",
+      "posted_at": "2026-11-18T12:30:00+08:00",
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26102910008",
+      "status": "售后完成",
+      "reason": "被套拉链开裂",
+      "created_at": "2026-11-01T22:44:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111401009",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "精装笔记本套装",
+    "shop_name": "纸间文具店",
+    "category": "文具",
+    "sku": "A5 / 两本装",
+    "icon": "book",
+    "product_aliases": [
+      "笔记本",
+      "文具"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 8900,
+    "subtotal_cents": 8900,
+    "promotion_cents": 0,
+    "coupon_cents": 2000,
+    "freight_cents": 600,
+    "amount_due_cents": 7500,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611141009",
+    "status": "pending_payment",
+    "status_label": "待付款",
+    "created_at": "2026-11-14T11:29:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-11-16T11:32:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110901010",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "玻璃保鲜盒",
+    "shop_name": "器物生活家居店",
+    "category": "家居",
+    "sku": "三件套 / 透明",
+    "icon": "box",
+    "product_aliases": [
+      "保鲜盒"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 6900,
+    "subtotal_cents": 13800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 13800,
+    "paid_cents": 13800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611091010",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-09T08:22:00+08:00",
+    "paid_at": "2026-11-09T08:25:00+08:00",
+    "promised_ship_at": "2026-11-11T08:25:00+08:00",
+    "shipped_at": "2026-11-10T02:25:00+08:00",
+    "signed_at": "2026-11-12T05:25:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0009A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109100010",
+        "kind": "purchase",
+        "kind_label": "购买包裹1",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-12T05:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T02:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T09:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-12T01:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-12T05:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      },
+      {
+        "id": "PK0009B",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109100010B",
+        "kind": "purchase",
+        "kind_label": "购买包裹2",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-12T05:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T02:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T09:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-12T01:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-12T05:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101601011",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "现磨挂耳咖啡",
+    "shop_name": "慢岛咖啡旗舰店",
+    "category": "食品",
+    "sku": "中度烘焙 / 20包",
+    "icon": "coffee",
+    "product_aliases": [
+      "挂耳咖啡",
+      "咖啡"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 9900,
+    "subtotal_cents": 19800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 19800,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610161011",
+    "status": "cancelled",
+    "status_label": "已取消",
+    "created_at": "2026-10-16T15:15:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-10-18T15:18:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": "2026-10-16T16:15:00+08:00",
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082601012",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "台式护眼灯",
+    "shop_name": "弧光数码专营店",
+    "category": "家电",
+    "sku": "星雾银 / 触控款",
+    "icon": "lamp",
+    "product_aliases": [
+      "护眼灯",
+      "台灯"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 25900,
+    "subtotal_cents": 25900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 25900,
+    "paid_cents": 25900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608261012",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-26T12:08:00+08:00",
+    "paid_at": "2026-08-26T12:11:00+08:00",
+    "promised_ship_at": "2026-08-28T12:11:00+08:00",
+    "shipped_at": "2026-08-27T06:11:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0011A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260826100012",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-27T06:11:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-27T13:11:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111001013",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "开放式运动耳机",
+    "shop_name": "曜声音频旗舰店",
+    "category": "数码配件",
+    "sku": "石墨黑 / 防水运动款",
+    "icon": "headphones",
+    "product_aliases": [
+      "耳机",
+      "运动耳机"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 32900,
+    "subtotal_cents": 32900,
+    "promotion_cents": 5000,
+    "coupon_cents": 2000,
+    "freight_cents": 0,
+    "amount_due_cents": 25900,
+    "paid_cents": 25900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611101013",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-10T09:01:00+08:00",
+    "paid_at": "2026-11-10T09:04:00+08:00",
+    "promised_ship_at": "2026-11-12T09:04:00+08:00",
+    "shipped_at": "2026-11-11T03:04:00+08:00",
+    "signed_at": "2026-11-13T06:04:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0012A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110100013",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-13T06:04:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T03:04:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T10:04:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T02:04:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-13T06:04:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111601014",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "便携固态硬盘",
+    "shop_name": "弧光数码专营店",
+    "category": "数码配件",
+    "sku": "1TB / USB 3.2",
+    "icon": "box",
+    "product_aliases": [
+      "硬盘",
+      "固态硬盘"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 53900,
+    "subtotal_cents": 53900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 53900,
+    "paid_cents": 53900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611161014",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-16T05:54:00+08:00",
+    "paid_at": "2026-11-16T05:57:00+08:00",
+    "promised_ship_at": "2026-11-18T05:57:00+08:00",
+    "shipped_at": "2026-11-16T23:57:00+08:00",
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0013A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261116100014",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-16T23:57:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T06:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T15:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已发往上海分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111201015",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "显示器悬臂支架",
+    "shop_name": "锐点办公专营店",
+    "category": "数码配件",
+    "sku": "单屏 / 17至32英寸",
+    "icon": "box",
+    "product_aliases": [
+      "支架",
+      "显示器支架"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 21900,
+    "subtotal_cents": 21900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 21900,
+    "paid_cents": 21900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611121015",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-12T12:47:00+08:00",
+    "paid_at": "2026-11-12T12:50:00+08:00",
+    "promised_ship_at": "2026-11-14T12:50:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111301016",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "男士速干运动T恤",
+    "shop_name": "动线运动旗舰店",
+    "category": "服饰",
+    "sku": "深蓝 / L",
+    "icon": "jacket",
+    "product_aliases": [
+      "T恤",
+      "速干衣"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 7900,
+    "subtotal_cents": 15800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 15800,
+    "paid_cents": 15800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611131016",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-13T10:30:00+08:00",
+    "paid_at": "2026-11-13T10:33:00+08:00",
+    "promised_ship_at": "2026-11-15T10:33:00+08:00",
+    "shipped_at": "2026-11-14T04:33:00+08:00",
+    "signed_at": "2026-11-16T07:33:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0015A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261113100016",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-16T07:33:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-14T04:33:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-14T11:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-16T03:33:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-16T07:33:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110301017",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "力量训练弹力带",
+    "shop_name": "动线运动旗舰店",
+    "category": "运动户外",
+    "sku": "中等阻力 / 单条",
+    "icon": "box",
+    "product_aliases": [
+      "弹力带"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 2900,
+    "subtotal_cents": 8700,
+    "promotion_cents": 0,
+    "coupon_cents": 2000,
+    "freight_cents": 600,
+    "amount_due_cents": 7300,
+    "paid_cents": 7300,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611031017",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T07:28:00+08:00",
+    "paid_at": "2026-11-03T07:31:00+08:00",
+    "promised_ship_at": "2026-11-05T07:31:00+08:00",
+    "shipped_at": "2026-11-04T01:31:00+08:00",
+    "signed_at": "2026-11-06T04:31:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0016A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103100017",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-06T04:31:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-04T01:31:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T08:31:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-06T00:31:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-06T04:31:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110801018",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "静音无线鼠标",
+    "shop_name": "锐点办公专营店",
+    "category": "数码配件",
+    "sku": "深空灰 / 双模",
+    "icon": "box",
+    "product_aliases": [
+      "鼠标"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 9900,
+    "subtotal_cents": 9900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 9900,
+    "paid_cents": 9900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611081018",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-08T14:21:00+08:00",
+    "paid_at": "2026-11-08T14:24:00+08:00",
+    "promised_ship_at": "2026-11-10T14:24:00+08:00",
+    "shipped_at": "2026-11-09T08:24:00+08:00",
+    "signed_at": "2026-11-11T11:24:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0017A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108100018",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-11T11:24:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T08:24:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T15:24:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T07:24:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-11T11:24:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110810018",
+      "amount_cents": 9900,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-11T23:24:00+08:00",
+      "approved_at": "2026-11-12T03:24:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110810018",
+      "status": "退款处理中",
+      "reason": "滚轮失灵",
+      "created_at": "2026-11-11T23:24:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026110601019",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "Type-C快充数据线",
+    "shop_name": "弧光数码专营店",
+    "category": "数码配件",
+    "sku": "1.5米 / 100W",
+    "icon": "battery",
+    "product_aliases": [
+      "数据线",
+      "充电线"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 3900,
+    "subtotal_cents": 11700,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 11700,
+    "paid_cents": 11700,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611061019",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-06T11:14:00+08:00",
+    "paid_at": "2026-11-06T11:17:00+08:00",
+    "promised_ship_at": "2026-11-08T11:17:00+08:00",
+    "shipped_at": "2026-11-07T05:17:00+08:00",
+    "signed_at": "2026-11-09T08:17:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0018A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106100019",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-09T08:17:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-07T05:17:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T12:17:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T04:17:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-09T08:17:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026102901020",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "户外徒步羊毛袜",
+    "shop_name": "山野服饰旗舰店",
+    "category": "服饰",
+    "sku": "深灰 / 41至44码 / 单双",
+    "icon": "shoe",
+    "product_aliases": [
+      "袜子",
+      "羊毛袜"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 4900,
+    "subtotal_cents": 9800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 10400,
+    "paid_cents": 10400,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610291020",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-29T08:07:00+08:00",
+    "paid_at": "2026-10-29T08:10:00+08:00",
+    "promised_ship_at": "2026-10-31T08:10:00+08:00",
+    "shipped_at": "2026-10-30T02:10:00+08:00",
+    "signed_at": "2026-11-01T05:10:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0019A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029100020",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-01T05:10:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-30T02:10:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T09:10:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-01T01:10:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-01T05:10:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111401021",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "即食原味燕麦片",
+    "shop_name": "谷物研究所食品店",
+    "category": "食品",
+    "sku": "500g / 袋",
+    "icon": "coffee",
+    "product_aliases": [
+      "燕麦",
+      "燕麦片"
+    ],
+    "fixture_version": 2,
+    "quantity": 4,
+    "unit_price_cents": 3290,
+    "subtotal_cents": 13160,
+    "promotion_cents": 0,
+    "coupon_cents": 2000,
+    "freight_cents": 0,
+    "amount_due_cents": 11160,
+    "paid_cents": 11160,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611141021",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-14T15:00:00+08:00",
+    "paid_at": "2026-11-14T15:03:00+08:00",
+    "promised_ship_at": "2026-11-16T15:03:00+08:00",
+    "shipped_at": "2026-11-15T09:03:00+08:00",
+    "signed_at": "2026-11-17T12:03:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0020A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261114100021",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 4,
+        "estimated_delivery_at": "2026-11-17T12:03:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-15T09:03:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-15T16:03:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T08:03:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-11-17T12:03:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110901022",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "电解质运动饮料",
+    "shop_name": "轻补给饮品店",
+    "category": "食品",
+    "sku": "500ml×12瓶 / 箱",
+    "icon": "coffee",
+    "product_aliases": [
+      "饮料",
+      "电解质水"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 5900,
+    "subtotal_cents": 11800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 11800,
+    "paid_cents": 11800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611091022",
+    "status": "out_for_delivery",
+    "status_label": "派送中",
+    "created_at": "2026-11-09T11:53:00+08:00",
+    "paid_at": "2026-11-09T11:56:00+08:00",
+    "promised_ship_at": "2026-11-11T11:56:00+08:00",
+    "shipped_at": "2026-11-10T05:56:00+08:00",
+    "signed_at": null,
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0021A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109100022",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "派送中",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T05:56:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T12:56:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101601023",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "锥形咖啡滤纸",
+    "shop_name": "慢岛咖啡旗舰店",
+    "category": "家居",
+    "sku": "V60 02 / 100张 / 包",
+    "icon": "box",
+    "product_aliases": [
+      "滤纸",
+      "咖啡滤纸"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 2500,
+    "subtotal_cents": 7500,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 8100,
+    "paid_cents": 8100,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610161023",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-16T08:46:00+08:00",
+    "paid_at": "2026-10-16T08:49:00+08:00",
+    "promised_ship_at": "2026-10-18T08:49:00+08:00",
+    "shipped_at": "2026-10-17T02:49:00+08:00",
+    "signed_at": "2026-10-19T05:49:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0022A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261016100023",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-10-19T05:49:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-17T02:49:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-17T09:49:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-19T01:49:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-10-19T05:49:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082601024",
+    "user_id": "u_jack",
+    "user_name": "jack",
+    "product_name": "人体工学办公椅",
+    "shop_name": "锐点办公专营店",
+    "category": "家具",
+    "sku": "黑色网布 / 带头枕",
+    "icon": "box",
+    "product_aliases": [
+      "椅子",
+      "办公椅"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 89900,
+    "subtotal_cents": 89900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 89900,
+    "paid_cents": 89900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608261024",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-26T05:39:00+08:00",
+    "paid_at": "2026-08-26T05:42:00+08:00",
+    "promised_ship_at": "2026-08-28T05:42:00+08:00",
+    "shipped_at": "2026-08-26T23:42:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Jack",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK0023A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260826100024",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-26T23:42:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-27T06:42:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往上海转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达上海服务网点，正在派送",
+            "location": "上海"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "上海"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111002001",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "家用空气净化器",
+    "shop_name": "净居家电旗舰店",
+    "category": "家电",
+    "sku": "适用45平方米 / 白色",
+    "icon": "box",
+    "product_aliases": [
+      "净化器",
+      "空气净化器"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 129900,
+    "subtotal_cents": 129900,
+    "promotion_cents": 20000,
+    "coupon_cents": 1000,
+    "freight_cents": 0,
+    "amount_due_cents": 108900,
+    "paid_cents": 108900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611102001",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-10T14:30:00+08:00",
+    "paid_at": "2026-11-10T14:33:00+08:00",
+    "promised_ship_at": "2026-11-12T14:33:00+08:00",
+    "shipped_at": "2026-11-11T08:33:00+08:00",
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1000A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110200001",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T08:33:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T15:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-12T00:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输延迟",
+            "detail": "双11高峰运输时效延长，包裹已发往杭州分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111602002",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "儿童防风连帽外套",
+    "shop_name": "小树童装旗舰店",
+    "category": "服饰",
+    "sku": "湖蓝 / 130cm",
+    "icon": "jacket",
+    "product_aliases": [
+      "外套",
+      "儿童外套"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 23900,
+    "subtotal_cents": 23900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 23900,
+    "paid_cents": 23900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611162002",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-16T10:23:00+08:00",
+    "paid_at": "2026-11-16T10:26:00+08:00",
+    "promised_ship_at": "2026-11-18T10:26:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111202003",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "声波电动牙刷",
+    "shop_name": "清齿个护旗舰店",
+    "category": "个护",
+    "sku": "晨雾蓝 / 标准套装",
+    "icon": "box",
+    "product_aliases": [
+      "电动牙刷",
+      "牙刷"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 19900,
+    "subtotal_cents": 19900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 19900,
+    "paid_cents": 19900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611122003",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-12T06:16:00+08:00",
+    "paid_at": "2026-11-12T06:19:00+08:00",
+    "promised_ship_at": "2026-11-14T06:19:00+08:00",
+    "shipped_at": "2026-11-13T00:19:00+08:00",
+    "signed_at": "2026-11-15T03:19:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1002A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261112200003",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-15T03:19:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-13T00:19:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T07:19:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-14T23:19:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-15T03:19:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26111220003",
+      "amount_cents": 19900,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-15T15:19:00+08:00",
+      "approved_at": "2026-11-15T19:19:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26111220003",
+      "status": "退款处理中",
+      "reason": "充电后无法开机",
+      "created_at": "2026-11-15T15:19:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111702004",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "婴儿手口湿巾",
+    "shop_name": "棉芽母婴旗舰店",
+    "category": "日用",
+    "sku": "80抽 / 包",
+    "icon": "box",
+    "product_aliases": [
+      "湿巾"
+    ],
+    "fixture_version": 2,
+    "quantity": 6,
+    "unit_price_cents": 1290,
+    "subtotal_cents": 7740,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 8340,
+    "paid_cents": 8340,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611172004",
+    "status": "out_for_delivery",
+    "status_label": "部分派送",
+    "created_at": "2026-11-17T02:09:00+08:00",
+    "paid_at": "2026-11-17T02:12:00+08:00",
+    "promised_ship_at": "2026-11-19T02:12:00+08:00",
+    "shipped_at": "2026-11-17T20:12:00+08:00",
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1003A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261117200004",
+        "kind": "purchase",
+        "kind_label": "购买包裹1",
+        "status": "派送中",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T20:12:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T03:12:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "杭州"
+          }
+        ]
+      },
+      {
+        "id": "PK1003B",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261117200004B",
+        "kind": "purchase",
+        "kind_label": "购买包裹2",
+        "status": "运输中",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T20:12:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T03:12:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T13:30:00+08:00",
+            "status": "运输中",
+            "detail": "第二件包裹正在运往本地配送网点，暂未进入派送",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110302005",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "儿童姓名定制书包",
+    "shop_name": "小树定制工坊",
+    "category": "定制商品",
+    "sku": "姓名刺绣 / 藏青 / 小学款",
+    "icon": "book",
+    "product_aliases": [
+      "书包",
+      "定制书包"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 12900,
+    "subtotal_cents": 12900,
+    "promotion_cents": 0,
+    "coupon_cents": 1000,
+    "freight_cents": 0,
+    "amount_due_cents": 11900,
+    "paid_cents": 11900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611032005",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T12:02:00+08:00",
+    "paid_at": "2026-11-03T12:05:00+08:00",
+    "promised_ship_at": "2026-11-05T12:05:00+08:00",
+    "shipped_at": "2026-11-04T06:05:00+08:00",
+    "signed_at": "2026-11-06T09:05:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": true,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1004A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103200005",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-06T09:05:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-04T06:05:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T13:05:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-06T05:05:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-06T09:05:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110802006",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "儿童轻便运动鞋",
+    "shop_name": "小树童鞋旗舰店",
+    "category": "服饰",
+    "sku": "藏蓝 / 32",
+    "icon": "shoe",
+    "product_aliases": [
+      "运动鞋",
+      "童鞋"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 16900,
+    "subtotal_cents": 16900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 16900,
+    "paid_cents": 16900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611082006",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-08T07:55:00+08:00",
+    "paid_at": "2026-11-08T07:58:00+08:00",
+    "promised_ship_at": "2026-11-10T07:58:00+08:00",
+    "shipped_at": "2026-11-09T01:58:00+08:00",
+    "signed_at": "2026-11-11T04:58:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1005A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108200006",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-11T04:58:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T01:58:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T08:58:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T00:58:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-11T04:58:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110602007",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "不锈钢炒锅",
+    "shop_name": "灶物厨具旗舰店",
+    "category": "厨具",
+    "sku": "32cm / 无涂层",
+    "icon": "kettle",
+    "product_aliases": [
+      "炒锅",
+      "锅"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 26900,
+    "subtotal_cents": 26900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 26900,
+    "paid_cents": 26900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611062007",
+    "status": "return_in_transit",
+    "status_label": "退货运输中",
+    "created_at": "2026-11-06T03:48:00+08:00",
+    "paid_at": "2026-11-06T03:51:00+08:00",
+    "promised_ship_at": "2026-11-08T03:51:00+08:00",
+    "shipped_at": "2026-11-06T21:51:00+08:00",
+    "signed_at": "2026-11-09T00:51:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1006A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106200007",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-09T00:51:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-06T21:51:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T04:51:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-08T20:51:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-09T00:51:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      },
+      {
+        "id": "PK1006R",
+        "carrier": "顺丰速运",
+        "tracking_number": "SFR26111720007",
+        "kind": "return",
+        "kind_label": "寄回包裹",
+        "status": "退货运输中",
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T19:30:00+08:00",
+            "status": "已揽收",
+            "detail": "退货包裹已由收件地揽收",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-18T13:30:00+08:00",
+            "status": "运输中",
+            "detail": "退货包裹正在运往商家苏州退货仓",
+            "location": "运输途中"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110620007",
+      "amount_cents": 26900,
+      "channel": "原支付银行卡",
+      "status": "等待退货验收",
+      "requested_at": "2026-11-09T12:51:00+08:00",
+      "approved_at": "2026-11-09T16:51:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "打款后参考1至5个工作日，具体以渠道记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110620007",
+      "status": "待商家收货",
+      "reason": "锅底受热后明显变形",
+      "created_at": "2026-11-09T12:51:00+08:00",
+      "return_received_at": null
+    }
+  },
+  {
+    "id": "DD2026102902008",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "全棉四季被",
+    "shop_name": "素居家纺旗舰店",
+    "category": "家居",
+    "sku": "200×230cm / 米白",
+    "icon": "bed",
+    "product_aliases": [
+      "被子",
+      "四季被"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 29900,
+    "subtotal_cents": 29900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 29900,
+    "paid_cents": 29900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610292008",
+    "status": "refunded",
+    "status_label": "退款已到账",
+    "created_at": "2026-10-29T09:41:00+08:00",
+    "paid_at": "2026-10-29T09:44:00+08:00",
+    "promised_ship_at": "2026-10-31T09:44:00+08:00",
+    "shipped_at": "2026-10-30T03:44:00+08:00",
+    "signed_at": "2026-11-01T06:44:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1007A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029200008",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-01T06:44:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-30T03:44:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T10:44:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-01T02:44:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-01T06:44:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26102920008",
+      "amount_cents": 29900,
+      "channel": "平台余额",
+      "status": "已到账",
+      "requested_at": "2026-11-01T18:44:00+08:00",
+      "approved_at": "2026-11-01T22:44:00+08:00",
+      "completed_at": "2026-11-18T09:30:00+08:00",
+      "posted_at": "2026-11-18T12:30:00+08:00",
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26102920008",
+      "status": "售后完成",
+      "reason": "边缘开线",
+      "created_at": "2026-11-01T18:44:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111402009",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "亲子逻辑桌游",
+    "shop_name": "童趣益智专营店",
+    "category": "玩具",
+    "sku": "6岁以上 / 家庭版",
+    "icon": "book",
+    "product_aliases": [
+      "桌游"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 12800,
+    "subtotal_cents": 12800,
+    "promotion_cents": 0,
+    "coupon_cents": 1000,
+    "freight_cents": 0,
+    "amount_due_cents": 11800,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611142009",
+    "status": "pending_payment",
+    "status_label": "待付款",
+    "created_at": "2026-11-14T10:29:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-11-16T10:32:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110902010",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "食品密封保鲜袋",
+    "shop_name": "洁简家居专营店",
+    "category": "日用",
+    "sku": "中号 / 50只 / 盒",
+    "icon": "box",
+    "product_aliases": [
+      "保鲜袋",
+      "密封袋"
+    ],
+    "fixture_version": 2,
+    "quantity": 4,
+    "unit_price_cents": 1590,
+    "subtotal_cents": 6360,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 6960,
+    "paid_cents": 6960,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611092010",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-09T06:22:00+08:00",
+    "paid_at": "2026-11-09T06:25:00+08:00",
+    "promised_ship_at": "2026-11-11T06:25:00+08:00",
+    "shipped_at": "2026-11-10T00:25:00+08:00",
+    "signed_at": "2026-11-12T03:25:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1009A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109200010",
+        "kind": "purchase",
+        "kind_label": "购买包裹1",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-12T03:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T00:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T07:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T23:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-12T03:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      },
+      {
+        "id": "PK1009B",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109200010B",
+        "kind": "purchase",
+        "kind_label": "购买包裹2",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-12T03:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T00:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T07:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T23:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-12T03:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101602011",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "原生木浆抽纸",
+    "shop_name": "洁简家居专营店",
+    "category": "日用",
+    "sku": "100抽×24包 / 箱",
+    "icon": "box",
+    "product_aliases": [
+      "抽纸",
+      "纸巾"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 3990,
+    "subtotal_cents": 11970,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 11970,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610162011",
+    "status": "cancelled",
+    "status_label": "已取消",
+    "created_at": "2026-10-16T12:15:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-10-18T12:18:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": "2026-10-16T13:15:00+08:00",
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082602012",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "自动集尘扫地机器人",
+    "shop_name": "净居家电旗舰店",
+    "category": "家电",
+    "sku": "扫拖一体 / 基站版",
+    "icon": "box",
+    "product_aliases": [
+      "扫地机器人",
+      "扫地机"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 219900,
+    "subtotal_cents": 219900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 219900,
+    "paid_cents": 219900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608262012",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-26T08:08:00+08:00",
+    "paid_at": "2026-08-26T08:11:00+08:00",
+    "promised_ship_at": "2026-08-28T08:11:00+08:00",
+    "shipped_at": "2026-08-27T02:11:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1011A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260826200012",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-27T02:11:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-27T09:11:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111002013",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "非转基因菜籽油",
+    "shop_name": "禾味粮油旗舰店",
+    "category": "食品",
+    "sku": "5L / 桶",
+    "icon": "coffee",
+    "product_aliases": [
+      "食用油",
+      "菜籽油"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 7990,
+    "subtotal_cents": 15980,
+    "promotion_cents": 0,
+    "coupon_cents": 1000,
+    "freight_cents": 0,
+    "amount_due_cents": 14980,
+    "paid_cents": 14980,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611102013",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-10T08:01:00+08:00",
+    "paid_at": "2026-11-10T08:04:00+08:00",
+    "promised_ship_at": "2026-11-12T08:04:00+08:00",
+    "shipped_at": "2026-11-11T02:04:00+08:00",
+    "signed_at": "2026-11-13T05:04:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1012A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110200013",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-13T05:04:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T02:04:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T09:04:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T01:04:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-13T05:04:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111602014",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "家庭装低泡洗衣液",
+    "shop_name": "洁简家居专营店",
+    "category": "日用",
+    "sku": "3kg / 瓶",
+    "icon": "box",
+    "product_aliases": [
+      "洗衣液"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 3290,
+    "subtotal_cents": 9870,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 10470,
+    "paid_cents": 10470,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611162014",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-16T03:54:00+08:00",
+    "paid_at": "2026-11-16T03:57:00+08:00",
+    "promised_ship_at": "2026-11-18T03:57:00+08:00",
+    "shipped_at": "2026-11-16T21:57:00+08:00",
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1013A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261116200014",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-16T21:57:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T04:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T13:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已发往杭州分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111202015",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "儿童科普绘本礼盒",
+    "shop_name": "纸间图书专营店",
+    "category": "图书",
+    "sku": "自然科学 / 10册装",
+    "icon": "book",
+    "product_aliases": [
+      "绘本",
+      "科普绘本"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 16800,
+    "subtotal_cents": 16800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 16800,
+    "paid_cents": 16800,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611122015",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-12T09:47:00+08:00",
+    "paid_at": "2026-11-12T09:50:00+08:00",
+    "promised_ship_at": "2026-11-14T09:50:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111302016",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "加厚纯棉浴巾",
+    "shop_name": "素居家纺旗舰店",
+    "category": "家居",
+    "sku": "70×140cm / 灰蓝",
+    "icon": "bed",
+    "product_aliases": [
+      "浴巾"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 5900,
+    "subtotal_cents": 11800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 11800,
+    "paid_cents": 11800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611132016",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-13T10:30:00+08:00",
+    "paid_at": "2026-11-13T10:33:00+08:00",
+    "promised_ship_at": "2026-11-15T10:33:00+08:00",
+    "shipped_at": "2026-11-14T04:33:00+08:00",
+    "signed_at": "2026-11-16T07:33:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1015A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261113200016",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-16T07:33:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-14T04:33:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-14T11:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-16T03:33:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-16T07:33:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110302017",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "家用陶瓷米饭碗",
+    "shop_name": "器物生活家居店",
+    "category": "厨具",
+    "sku": "4.5英寸 / 白色 / 单只",
+    "icon": "box",
+    "product_aliases": [
+      "饭碗",
+      "碗"
+    ],
+    "fixture_version": 2,
+    "quantity": 6,
+    "unit_price_cents": 1290,
+    "subtotal_cents": 7740,
+    "promotion_cents": 0,
+    "coupon_cents": 1000,
+    "freight_cents": 600,
+    "amount_due_cents": 7340,
+    "paid_cents": 7340,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611032017",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T06:28:00+08:00",
+    "paid_at": "2026-11-03T06:31:00+08:00",
+    "promised_ship_at": "2026-11-05T06:31:00+08:00",
+    "shipped_at": "2026-11-04T00:31:00+08:00",
+    "signed_at": "2026-11-06T03:31:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1016A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103200017",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 6,
+        "estimated_delivery_at": "2026-11-06T03:31:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-04T00:31:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T07:31:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-05T23:31:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-06T03:31:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110802018",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "露营便携折叠椅",
+    "shop_name": "山野户外旗舰店",
+    "category": "运动户外",
+    "sku": "卡其 / 标准款",
+    "icon": "box",
+    "product_aliases": [
+      "折叠椅",
+      "露营椅"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 9900,
+    "subtotal_cents": 19800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 19800,
+    "paid_cents": 19800,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611082018",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-08T12:21:00+08:00",
+    "paid_at": "2026-11-08T12:24:00+08:00",
+    "promised_ship_at": "2026-11-10T12:24:00+08:00",
+    "shipped_at": "2026-11-09T06:24:00+08:00",
+    "signed_at": "2026-11-11T09:24:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1017A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108200018",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-11T09:24:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T06:24:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T13:24:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T05:24:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-11T09:24:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110820018",
+      "amount_cents": 19800,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-11T21:24:00+08:00",
+      "approved_at": "2026-11-12T01:24:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110820018",
+      "status": "退款处理中",
+      "reason": "椅脚连接处松动",
+      "created_at": "2026-11-11T21:24:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026110602019",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "成犬鸡肉配方狗粮",
+    "shop_name": "宠物食堂旗舰店",
+    "category": "宠物",
+    "sku": "5kg / 袋",
+    "icon": "box",
+    "product_aliases": [
+      "狗粮",
+      "宠物主粮"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 15900,
+    "subtotal_cents": 31800,
+    "promotion_cents": 5000,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 26800,
+    "paid_cents": 26800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611062019",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-06T08:14:00+08:00",
+    "paid_at": "2026-11-06T08:17:00+08:00",
+    "promised_ship_at": "2026-11-08T08:17:00+08:00",
+    "shipped_at": "2026-11-07T02:17:00+08:00",
+    "signed_at": "2026-11-09T05:17:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1018A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106200019",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-09T05:17:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-07T02:17:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T09:17:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T01:17:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-09T05:17:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026102902020",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "黄铜冷热水角阀",
+    "shop_name": "匠造五金专营店",
+    "category": "五金",
+    "sku": "4分接口 / 通用款",
+    "icon": "box",
+    "product_aliases": [
+      "角阀"
+    ],
+    "fixture_version": 2,
+    "quantity": 4,
+    "unit_price_cents": 2590,
+    "subtotal_cents": 10360,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 10360,
+    "paid_cents": 10360,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610292020",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-29T04:07:00+08:00",
+    "paid_at": "2026-10-29T04:10:00+08:00",
+    "promised_ship_at": "2026-10-31T04:10:00+08:00",
+    "shipped_at": "2026-10-29T22:10:00+08:00",
+    "signed_at": "2026-11-01T01:10:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1019A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029200020",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 4,
+        "estimated_delivery_at": "2026-11-01T01:10:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-29T22:10:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T05:10:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-31T21:10:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-01T01:10:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111402021",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "搬家瓦楞收纳箱",
+    "shop_name": "洁简家居专营店",
+    "category": "家居",
+    "sku": "60×40×40cm / 单只",
+    "icon": "box",
+    "product_aliases": [
+      "纸箱",
+      "收纳箱"
+    ],
+    "fixture_version": 2,
+    "quantity": 5,
+    "unit_price_cents": 990,
+    "subtotal_cents": 4950,
+    "promotion_cents": 0,
+    "coupon_cents": 1000,
+    "freight_cents": 600,
+    "amount_due_cents": 4550,
+    "paid_cents": 4550,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611142021",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-14T14:00:00+08:00",
+    "paid_at": "2026-11-14T14:03:00+08:00",
+    "promised_ship_at": "2026-11-16T14:03:00+08:00",
+    "shipped_at": "2026-11-15T08:03:00+08:00",
+    "signed_at": "2026-11-17T11:03:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1020A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261114200021",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 5,
+        "estimated_delivery_at": "2026-11-17T11:03:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-15T08:03:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-15T15:03:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T07:03:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-11-17T11:03:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110902022",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "净水器复合滤芯",
+    "shop_name": "净居家电旗舰店",
+    "category": "家电",
+    "sku": "前置复合芯 / 适配K3",
+    "icon": "box",
+    "product_aliases": [
+      "滤芯",
+      "净水滤芯"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 18900,
+    "subtotal_cents": 37800,
+    "promotion_cents": 5000,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 32800,
+    "paid_cents": 32800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611092022",
+    "status": "out_for_delivery",
+    "status_label": "派送中",
+    "created_at": "2026-11-09T09:53:00+08:00",
+    "paid_at": "2026-11-09T09:56:00+08:00",
+    "promised_ship_at": "2026-11-11T09:56:00+08:00",
+    "shipped_at": "2026-11-10T03:56:00+08:00",
+    "signed_at": null,
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1021A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109200022",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "派送中",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T03:56:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T10:56:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101602023",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "电动牙刷替换刷头",
+    "shop_name": "清齿个护旗舰店",
+    "category": "个护",
+    "sku": "柔软刷毛 / 4支装",
+    "icon": "box",
+    "product_aliases": [
+      "刷头",
+      "替换刷头"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 4900,
+    "subtotal_cents": 14700,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 14700,
+    "paid_cents": 14700,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610162023",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-16T05:46:00+08:00",
+    "paid_at": "2026-10-16T05:49:00+08:00",
+    "promised_ship_at": "2026-10-18T05:49:00+08:00",
+    "shipped_at": "2026-10-16T23:49:00+08:00",
+    "signed_at": "2026-10-19T02:49:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1022A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261016200023",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-10-19T02:49:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-16T23:49:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-17T06:49:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-18T22:49:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-10-19T02:49:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082602024",
+    "user_id": "u_tom",
+    "user_name": "tom",
+    "product_name": "婴儿奶瓶蒸汽消毒器",
+    "shop_name": "棉芽母婴旗舰店",
+    "category": "母婴",
+    "sku": "6瓶位 / 带烘干",
+    "icon": "box",
+    "product_aliases": [
+      "消毒器",
+      "奶瓶消毒器"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 39900,
+    "subtotal_cents": 39900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 39900,
+    "paid_cents": 39900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608262024",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-26T01:39:00+08:00",
+    "paid_at": "2026-08-26T01:42:00+08:00",
+    "promised_ship_at": "2026-08-28T01:42:00+08:00",
+    "shipped_at": "2026-08-26T19:42:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Tom",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK1023A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260826200024",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-26T19:42:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-27T02:42:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往杭州转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达杭州服务网点，正在派送",
+            "location": "杭州"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "杭州"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111003001",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "便携高速吹风机",
+    "shop_name": "沐风个护旗舰店",
+    "category": "个护",
+    "sku": "雾粉 / 负离子款",
+    "icon": "box",
+    "product_aliases": [
+      "吹风机"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 59900,
+    "subtotal_cents": 59900,
+    "promotion_cents": 5000,
+    "coupon_cents": 500,
+    "freight_cents": 0,
+    "amount_due_cents": 54400,
+    "paid_cents": 54400,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611103001",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-10T13:30:00+08:00",
+    "paid_at": "2026-11-10T13:33:00+08:00",
+    "promised_ship_at": "2026-11-12T13:33:00+08:00",
+    "shipped_at": "2026-11-11T07:33:00+08:00",
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2000A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110300001",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T07:33:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T14:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T23:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输延迟",
+            "detail": "双11高峰运输时效延长，包裹已发往成都分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111603002",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "羊毛针织开衫",
+    "shop_name": "织时女装旗舰店",
+    "category": "服饰",
+    "sku": "燕麦色 / M",
+    "icon": "jacket",
+    "product_aliases": [
+      "开衫",
+      "针织衫"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 42900,
+    "subtotal_cents": 42900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 42900,
+    "paid_cents": 42900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611163002",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-16T08:23:00+08:00",
+    "paid_at": "2026-11-16T08:26:00+08:00",
+    "promised_ship_at": "2026-11-18T08:26:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111203003",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "保湿修护面霜",
+    "shop_name": "花序护肤旗舰店",
+    "category": "个护",
+    "sku": "50g / 无香款",
+    "icon": "box",
+    "product_aliases": [
+      "面霜"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 24900,
+    "subtotal_cents": 24900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 24900,
+    "paid_cents": 24900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611123003",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-12T03:16:00+08:00",
+    "paid_at": "2026-11-12T03:19:00+08:00",
+    "promised_ship_at": "2026-11-14T03:19:00+08:00",
+    "shipped_at": "2026-11-12T21:19:00+08:00",
+    "signed_at": "2026-11-15T00:19:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2002A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261112300003",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-15T00:19:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-12T21:19:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T04:19:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-14T20:19:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-15T00:19:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26111230003",
+      "amount_cents": 24900,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-15T12:19:00+08:00",
+      "approved_at": "2026-11-15T16:19:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26111230003",
+      "status": "退款处理中",
+      "reason": "收到时玻璃瓶身破损",
+      "created_at": "2026-11-15T12:19:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111603004",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "防晒乳液",
+    "shop_name": "花序护肤旗舰店",
+    "category": "个护",
+    "sku": "50ml / SPF50+",
+    "icon": "box",
+    "product_aliases": [
+      "防晒",
+      "防晒乳"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 8900,
+    "subtotal_cents": 17800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 17800,
+    "paid_cents": 17800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611163004",
+    "status": "out_for_delivery",
+    "status_label": "派送中",
+    "created_at": "2026-11-16T22:09:00+08:00",
+    "paid_at": "2026-11-16T22:12:00+08:00",
+    "promised_ship_at": "2026-11-18T22:12:00+08:00",
+    "shipped_at": "2026-11-17T16:12:00+08:00",
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2003A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261116300004",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "派送中",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T16:12:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T23:12:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110303005",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "刻字定制银项链",
+    "shop_name": "星屿饰品旗舰店",
+    "category": "定制商品",
+    "sku": "S925银 / 首字母刻字",
+    "icon": "box",
+    "product_aliases": [
+      "项链",
+      "定制项链"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 29900,
+    "subtotal_cents": 29900,
+    "promotion_cents": 0,
+    "coupon_cents": 500,
+    "freight_cents": 0,
+    "amount_due_cents": 29400,
+    "paid_cents": 29400,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611033005",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T11:02:00+08:00",
+    "paid_at": "2026-11-03T11:05:00+08:00",
+    "promised_ship_at": "2026-11-05T11:05:00+08:00",
+    "shipped_at": "2026-11-04T05:05:00+08:00",
+    "signed_at": "2026-11-06T08:05:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": true,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2004A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103300005",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-06T08:05:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-04T05:05:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T12:05:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-06T04:05:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-06T08:05:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110803006",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "女子轻量训练运动鞋",
+    "shop_name": "动线运动旗舰店",
+    "category": "服饰",
+    "sku": "浅杏 / 38",
+    "icon": "shoe",
+    "product_aliases": [
+      "运动鞋",
+      "训练鞋"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 32900,
+    "subtotal_cents": 32900,
+    "promotion_cents": 5000,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 27900,
+    "paid_cents": 27900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611083006",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-08T05:55:00+08:00",
+    "paid_at": "2026-11-08T05:58:00+08:00",
+    "promised_ship_at": "2026-11-10T05:58:00+08:00",
+    "shipped_at": "2026-11-08T23:58:00+08:00",
+    "signed_at": "2026-11-11T02:58:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2005A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108300006",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-11T02:58:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-08T23:58:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T06:58:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T22:58:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-11T02:58:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110603007",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "可视空气炸锅",
+    "shop_name": "灶物厨具旗舰店",
+    "category": "家电",
+    "sku": "5L / 奶油白",
+    "icon": "box",
+    "product_aliases": [
+      "空气炸锅",
+      "炸锅"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 35900,
+    "subtotal_cents": 35900,
+    "promotion_cents": 5000,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 30900,
+    "paid_cents": 30900,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611063007",
+    "status": "return_in_transit",
+    "status_label": "退货运输中",
+    "created_at": "2026-11-06T00:48:00+08:00",
+    "paid_at": "2026-11-06T00:51:00+08:00",
+    "promised_ship_at": "2026-11-08T00:51:00+08:00",
+    "shipped_at": "2026-11-06T18:51:00+08:00",
+    "signed_at": "2026-11-08T21:51:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": "2026双11 · 每满300减50",
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2006A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106300007",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-08T21:51:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-06T18:51:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T01:51:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-08T17:51:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-08T21:51:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      },
+      {
+        "id": "PK2006R",
+        "carrier": "顺丰速运",
+        "tracking_number": "SFR26111730007",
+        "kind": "return",
+        "kind_label": "寄回包裹",
+        "status": "退货运输中",
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-17T19:30:00+08:00",
+            "status": "已揽收",
+            "detail": "退货包裹已由收件地揽收",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-18T13:30:00+08:00",
+            "status": "运输中",
+            "detail": "退货包裹正在运往商家苏州退货仓",
+            "location": "运输途中"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110630007",
+      "amount_cents": 30900,
+      "channel": "原支付银行卡",
+      "status": "等待退货验收",
+      "requested_at": "2026-11-09T09:51:00+08:00",
+      "approved_at": "2026-11-09T13:51:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "打款后参考1至5个工作日，具体以渠道记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110630007",
+      "status": "待商家收货",
+      "reason": "加热时温控异常",
+      "created_at": "2026-11-09T09:51:00+08:00",
+      "return_received_at": null
+    }
+  },
+  {
+    "id": "DD2026102903008",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "藤条香薰扩香瓶",
+    "shop_name": "香间生活旗舰店",
+    "category": "家居",
+    "sku": "白茶 / 150ml",
+    "icon": "box",
+    "product_aliases": [
+      "香薰",
+      "扩香瓶"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 12900,
+    "subtotal_cents": 12900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 12900,
+    "paid_cents": 12900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610293008",
+    "status": "refunded",
+    "status_label": "退款已到账",
+    "created_at": "2026-10-29T05:41:00+08:00",
+    "paid_at": "2026-10-29T05:44:00+08:00",
+    "promised_ship_at": "2026-10-31T05:44:00+08:00",
+    "shipped_at": "2026-10-29T23:44:00+08:00",
+    "signed_at": "2026-11-01T02:44:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2007A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029300008",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-01T02:44:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-29T23:44:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T06:44:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-31T22:44:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-01T02:44:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26102930008",
+      "amount_cents": 12900,
+      "channel": "平台余额",
+      "status": "已到账",
+      "requested_at": "2026-11-01T14:44:00+08:00",
+      "approved_at": "2026-11-01T18:44:00+08:00",
+      "completed_at": "2026-11-18T09:30:00+08:00",
+      "posted_at": "2026-11-18T12:30:00+08:00",
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26102930008",
+      "status": "售后完成",
+      "reason": "瓶口封装漏液",
+      "created_at": "2026-11-01T14:44:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026111403009",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "一体式硅胶烘焙刮刀",
+    "shop_name": "烘焙时光专营店",
+    "category": "厨具",
+    "sku": "浅粉 / 28cm",
+    "icon": "box",
+    "product_aliases": [
+      "刮刀",
+      "烘焙刮刀"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 1590,
+    "subtotal_cents": 4770,
+    "promotion_cents": 0,
+    "coupon_cents": 500,
+    "freight_cents": 600,
+    "amount_due_cents": 4870,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611143009",
+    "status": "pending_payment",
+    "status_label": "待付款",
+    "created_at": "2026-11-14T09:29:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-11-16T09:32:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110903010",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "手绘陶瓷马克杯",
+    "shop_name": "器物生活家居店",
+    "category": "厨具",
+    "sku": "350ml / 雏菊",
+    "icon": "box",
+    "product_aliases": [
+      "杯子",
+      "马克杯"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 5900,
+    "subtotal_cents": 11800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 11800,
+    "paid_cents": 11800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611093010",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-09T04:22:00+08:00",
+    "paid_at": "2026-11-09T04:25:00+08:00",
+    "promised_ship_at": "2026-11-11T04:25:00+08:00",
+    "shipped_at": "2026-11-09T22:25:00+08:00",
+    "signed_at": "2026-11-12T01:25:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2009A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109300010",
+        "kind": "purchase",
+        "kind_label": "购买包裹1",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-12T01:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T22:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T05:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T21:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-12T01:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      },
+      {
+        "id": "PK2009B",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109300010B",
+        "kind": "purchase",
+        "kind_label": "购买包裹2",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-12T01:25:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T22:25:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T05:25:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T21:25:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-12T01:25:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101603011",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "中焙挂耳咖啡",
+    "shop_name": "慢岛咖啡旗舰店",
+    "category": "食品",
+    "sku": "中焙 / 10包",
+    "icon": "coffee",
+    "product_aliases": [
+      "挂耳咖啡",
+      "咖啡"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 6900,
+    "subtotal_cents": 13800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 13800,
+    "paid_cents": 0,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610163011",
+    "status": "cancelled",
+    "status_label": "已取消",
+    "created_at": "2026-10-16T09:15:00+08:00",
+    "paid_at": null,
+    "promised_ship_at": "2026-10-18T09:18:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": "2026-10-16T10:15:00+08:00",
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082603012",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "硅胶声波洁面仪",
+    "shop_name": "沐风个护旗舰店",
+    "category": "个护",
+    "sku": "樱花粉 / 充电款",
+    "icon": "box",
+    "product_aliases": [
+      "洁面仪"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 19900,
+    "subtotal_cents": 19900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 19900,
+    "paid_cents": 19900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608263012",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-26T04:08:00+08:00",
+    "paid_at": "2026-08-26T04:11:00+08:00",
+    "promised_ship_at": "2026-08-28T04:11:00+08:00",
+    "shipped_at": "2026-08-26T22:11:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2011A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260826300012",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-26T22:11:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-27T05:11:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111003013",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "防滑瑜伽垫",
+    "shop_name": "动线运动旗舰店",
+    "category": "运动户外",
+    "sku": "183×61cm / 6mm",
+    "icon": "box",
+    "product_aliases": [
+      "瑜伽垫"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 15900,
+    "subtotal_cents": 15900,
+    "promotion_cents": 0,
+    "coupon_cents": 500,
+    "freight_cents": 0,
+    "amount_due_cents": 15400,
+    "paid_cents": 15400,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611103013",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-10T07:01:00+08:00",
+    "paid_at": "2026-11-10T07:04:00+08:00",
+    "promised_ship_at": "2026-11-12T07:04:00+08:00",
+    "shipped_at": "2026-11-11T01:04:00+08:00",
+    "signed_at": "2026-11-13T04:04:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2012A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261110300013",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-13T04:04:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-11T01:04:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T08:04:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-13T00:04:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-13T04:04:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111603014",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "抽屉分隔收纳盒",
+    "shop_name": "洁简家居专营店",
+    "category": "家居",
+    "sku": "27×15cm / 透明",
+    "icon": "box",
+    "product_aliases": [
+      "收纳盒",
+      "分隔盒"
+    ],
+    "fixture_version": 2,
+    "quantity": 4,
+    "unit_price_cents": 1990,
+    "subtotal_cents": 7960,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 8560,
+    "paid_cents": 8560,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611163014",
+    "status": "in_transit",
+    "status_label": "运输中",
+    "created_at": "2026-11-16T01:54:00+08:00",
+    "paid_at": "2026-11-16T01:57:00+08:00",
+    "promised_ship_at": "2026-11-18T01:57:00+08:00",
+    "shipped_at": "2026-11-16T19:57:00+08:00",
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2013A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261116300014",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "运输中",
+        "quantity": 4,
+        "estimated_delivery_at": "2026-11-19T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-16T19:57:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T02:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T11:57:00+08:00",
+            "status": "运输中",
+            "detail": "包裹到达华东中转枢纽，已完成分拣",
+            "location": "华东转运中心"
+          },
+          {
+            "time": "2026-11-18T11:30:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已发往成都分拨中心，预计次日送达，具体以最新运输记录为准",
+            "location": "华东转运中心"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111203015",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "木质滤挂咖啡架",
+    "shop_name": "慢岛咖啡旗舰店",
+    "category": "家居",
+    "sku": "胡桃木色 / 单杯",
+    "icon": "coffee",
+    "product_aliases": [
+      "咖啡架",
+      "滤挂架"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 7900,
+    "subtotal_cents": 7900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 8500,
+    "paid_cents": 8500,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611123015",
+    "status": "awaiting_shipment",
+    "status_label": "待发货",
+    "created_at": "2026-11-12T06:47:00+08:00",
+    "paid_at": "2026-11-12T06:50:00+08:00",
+    "promised_ship_at": "2026-11-14T06:50:00+08:00",
+    "shipped_at": null,
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111303016",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "燕麦保湿身体乳",
+    "shop_name": "花序护肤旗舰店",
+    "category": "个护",
+    "sku": "400ml / 轻香",
+    "icon": "box",
+    "product_aliases": [
+      "身体乳"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 6900,
+    "subtotal_cents": 13800,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 13800,
+    "paid_cents": 13800,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611133016",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-13T10:30:00+08:00",
+    "paid_at": "2026-11-13T10:33:00+08:00",
+    "promised_ship_at": "2026-11-15T10:33:00+08:00",
+    "shipped_at": "2026-11-14T04:33:00+08:00",
+    "signed_at": "2026-11-16T07:33:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2015A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261113300016",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-11-16T07:33:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-14T04:33:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-14T11:33:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-16T03:33:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-16T07:33:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110303017",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "乳木果滋润护手霜",
+    "shop_name": "花序护肤旗舰店",
+    "category": "个护",
+    "sku": "50g / 原香",
+    "icon": "box",
+    "product_aliases": [
+      "护手霜"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 2900,
+    "subtotal_cents": 8700,
+    "promotion_cents": 0,
+    "coupon_cents": 500,
+    "freight_cents": 600,
+    "amount_due_cents": 8800,
+    "paid_cents": 8800,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611033017",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-03T05:28:00+08:00",
+    "paid_at": "2026-11-03T05:31:00+08:00",
+    "promised_ship_at": "2026-11-05T05:31:00+08:00",
+    "shipped_at": "2026-11-03T23:31:00+08:00",
+    "signed_at": "2026-11-06T02:31:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2016A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261103300017",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-06T02:31:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-03T23:31:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-04T06:31:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-05T22:31:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-06T02:31:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110803018",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "手持电动打蛋器",
+    "shop_name": "烘焙时光专营店",
+    "category": "家电",
+    "sku": "5档调速 / 白色",
+    "icon": "box",
+    "product_aliases": [
+      "打蛋器"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 9900,
+    "subtotal_cents": 9900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 9900,
+    "paid_cents": 9900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611083018",
+    "status": "refund_processing",
+    "status_label": "退款处理中",
+    "created_at": "2026-11-08T10:21:00+08:00",
+    "paid_at": "2026-11-08T10:24:00+08:00",
+    "promised_ship_at": "2026-11-10T10:24:00+08:00",
+    "shipped_at": "2026-11-09T04:24:00+08:00",
+    "signed_at": "2026-11-11T07:24:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2017A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261108300018",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-11-11T07:24:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-09T04:24:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-09T11:24:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-11T03:24:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-11T07:24:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": {
+      "id": "RF26110830018",
+      "amount_cents": 9900,
+      "channel": "平台余额",
+      "status": "退款处理中",
+      "requested_at": "2026-11-11T19:24:00+08:00",
+      "approved_at": "2026-11-11T23:24:00+08:00",
+      "completed_at": null,
+      "posted_at": null,
+      "estimated_posting": "以平台余额实际入账记录为准"
+    },
+    "after_sale": {
+      "id": "AS26110830018",
+      "status": "退款处理中",
+      "reason": "高速档无法正常转动",
+      "created_at": "2026-11-11T19:24:00+08:00",
+      "return_received_at": "2026-11-17T13:30:00+08:00"
+    }
+  },
+  {
+    "id": "DD2026110603019",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "防滑无痕衣架",
+    "shop_name": "洁简家居专营店",
+    "category": "家居",
+    "sku": "10支装 / 米白",
+    "icon": "box",
+    "product_aliases": [
+      "衣架"
+    ],
+    "fixture_version": 2,
+    "quantity": 5,
+    "unit_price_cents": 1990,
+    "subtotal_cents": 9950,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 9950,
+    "paid_cents": 9950,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611063019",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-06T05:14:00+08:00",
+    "paid_at": "2026-11-06T05:17:00+08:00",
+    "promised_ship_at": "2026-11-08T05:17:00+08:00",
+    "shipped_at": "2026-11-06T23:17:00+08:00",
+    "signed_at": "2026-11-09T02:17:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2018A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261106300019",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 5,
+        "estimated_delivery_at": "2026-11-09T02:17:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-06T23:17:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-07T06:17:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-08T22:17:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-09T02:17:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026102903020",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "烘焙黑巧克力豆",
+    "shop_name": "烘焙时光专营店",
+    "category": "食品",
+    "sku": "500g / 可可含量55%",
+    "icon": "box",
+    "product_aliases": [
+      "巧克力",
+      "巧克力豆"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 3990,
+    "subtotal_cents": 7980,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 8580,
+    "paid_cents": 8580,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610293020",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-29T00:07:00+08:00",
+    "paid_at": "2026-10-29T00:10:00+08:00",
+    "promised_ship_at": "2026-10-31T00:10:00+08:00",
+    "shipped_at": "2026-10-29T18:10:00+08:00",
+    "signed_at": "2026-10-31T21:10:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2019A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261029300020",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-10-31T21:10:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-29T18:10:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-30T01:10:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-31T17:10:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-10-31T21:10:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026111403021",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "混合豆腐猫砂",
+    "shop_name": "宠物食堂旗舰店",
+    "category": "宠物",
+    "sku": "2.5kg / 原味",
+    "icon": "box",
+    "product_aliases": [
+      "猫砂"
+    ],
+    "fixture_version": 2,
+    "quantity": 3,
+    "unit_price_cents": 2990,
+    "subtotal_cents": 8970,
+    "promotion_cents": 0,
+    "coupon_cents": 500,
+    "freight_cents": 600,
+    "amount_due_cents": 9070,
+    "paid_cents": 9070,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2611143021",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-11-14T13:00:00+08:00",
+    "paid_at": "2026-11-14T13:03:00+08:00",
+    "promised_ship_at": "2026-11-16T13:03:00+08:00",
+    "shipped_at": "2026-11-15T07:03:00+08:00",
+    "signed_at": "2026-11-17T10:03:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2020A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261114300021",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 3,
+        "estimated_delivery_at": "2026-11-17T10:03:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-15T07:03:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-15T14:03:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-17T06:03:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-11-17T10:03:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026110903022",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "天然纯棉化妆棉",
+    "shop_name": "花序护肤旗舰店",
+    "category": "个护",
+    "sku": "100片 / 盒",
+    "icon": "box",
+    "product_aliases": [
+      "化妆棉"
+    ],
+    "fixture_version": 2,
+    "quantity": 4,
+    "unit_price_cents": 1590,
+    "subtotal_cents": 6360,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 6960,
+    "paid_cents": 6960,
+    "payment_method": "原支付银行卡",
+    "payment_reference": "PAY2611093022",
+    "status": "out_for_delivery",
+    "status_label": "派送中",
+    "created_at": "2026-11-09T07:53:00+08:00",
+    "paid_at": "2026-11-09T07:56:00+08:00",
+    "promised_ship_at": "2026-11-11T07:56:00+08:00",
+    "shipped_at": "2026-11-10T01:56:00+08:00",
+    "signed_at": null,
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2021A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT261109300022",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "派送中",
+        "quantity": 4,
+        "estimated_delivery_at": "2026-11-18T18:00:00+08:00",
+        "events": [
+          {
+            "time": "2026-11-10T01:56:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-10T08:56:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-11-18T12:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都配送网点，配送员正在派送，预计今日18:00前送达",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026101603023",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "金属防滑书立",
+    "shop_name": "纸间文具店",
+    "category": "文具",
+    "sku": "一对装 / 奶油黄",
+    "icon": "book",
+    "product_aliases": [
+      "书立"
+    ],
+    "fixture_version": 2,
+    "quantity": 2,
+    "unit_price_cents": 2590,
+    "subtotal_cents": 5180,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 600,
+    "amount_due_cents": 5780,
+    "paid_cents": 5780,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2610163023",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-10-16T02:46:00+08:00",
+    "paid_at": "2026-10-16T02:49:00+08:00",
+    "promised_ship_at": "2026-10-18T02:49:00+08:00",
+    "shipped_at": "2026-10-16T20:49:00+08:00",
+    "signed_at": "2026-10-18T23:49:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": false,
+    "return_shipping_protection": false,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2022A",
+        "carrier": "顺丰速运",
+        "tracking_number": "SF261016300023",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 2,
+        "estimated_delivery_at": "2026-10-18T23:49:00+08:00",
+        "events": [
+          {
+            "time": "2026-10-16T20:49:00+08:00",
+            "status": "已揽收",
+            "detail": "顺丰速运已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-17T03:49:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-10-18T19:49:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-10-18T23:49:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  },
+  {
+    "id": "DD2026082503024",
+    "user_id": "u_mary",
+    "user_name": "mary",
+    "product_name": "床头夹式阅读灯",
+    "shop_name": "器物生活家居店",
+    "category": "家电",
+    "sku": "暖白光 / 可调光",
+    "icon": "lamp",
+    "product_aliases": [
+      "阅读灯",
+      "床头灯"
+    ],
+    "fixture_version": 2,
+    "quantity": 1,
+    "unit_price_cents": 12900,
+    "subtotal_cents": 12900,
+    "promotion_cents": 0,
+    "coupon_cents": 0,
+    "freight_cents": 0,
+    "amount_due_cents": 12900,
+    "paid_cents": 12900,
+    "payment_method": "平台余额",
+    "payment_reference": "PAY2608253024",
+    "status": "signed",
+    "status_label": "已签收",
+    "created_at": "2026-08-25T21:39:00+08:00",
+    "paid_at": "2026-08-25T21:42:00+08:00",
+    "promised_ship_at": "2026-08-27T21:42:00+08:00",
+    "shipped_at": "2026-08-26T15:42:00+08:00",
+    "signed_at": "2026-08-30T15:30:00+08:00",
+    "recipient": "Mary",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "custom_made": false,
+    "promotion_label": null,
+    "quality_issue": true,
+    "return_shipping_protection": true,
+    "cancelled_at": null,
+    "parcels": [
+      {
+        "id": "PK2023A",
+        "carrier": "中通快递",
+        "tracking_number": "ZT260825300024",
+        "kind": "purchase",
+        "kind_label": "购买包裹",
+        "status": "已签收",
+        "quantity": 1,
+        "estimated_delivery_at": "2026-08-30T15:30:00+08:00",
+        "events": [
+          {
+            "time": "2026-08-26T15:42:00+08:00",
+            "status": "已揽收",
+            "detail": "中通快递已揽收包裹，离开苏州吴中集散点",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-26T22:42:00+08:00",
+            "status": "运输中",
+            "detail": "包裹已离开苏州转运中心，发往成都转运中心",
+            "location": "苏州"
+          },
+          {
+            "time": "2026-08-30T11:30:00+08:00",
+            "status": "派送中",
+            "detail": "包裹到达成都服务网点，正在派送",
+            "location": "成都"
+          },
+          {
+            "time": "2026-08-30T15:30:00+08:00",
+            "status": "已签收",
+            "detail": "收件人本人签收，请保留商品及外包装",
+            "location": "成都"
+          }
+        ]
+      }
+    ],
+    "refund": null,
+    "after_sale": null
+  }
+]

@@ -1,0 +1,22 @@
+# Generated local paths, derived data, private models and Qdrant runtime.
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite*
+*.db
+*.npy
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+models/
+storage/
+data/
+.cache/
+.RAG-build-*/
+/RAG工程/config.json
+/RAG工程/文档数据集/*/config.json
+/RAG工程/enrichments.llm.jsonl
+/RAG工程/向量化/embedding_config.json
+/RAG工程/向量数据库/database_config.json

@@ -1,0 +1,4 @@
+torch>=2.2,<3
+transformers==4.57.1
+numpy>=1.26,<3
+safetensors>=0.4

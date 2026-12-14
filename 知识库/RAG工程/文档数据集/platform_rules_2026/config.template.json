@@ -1,0 +1,29 @@
+{
+  "source_path": "电商平台交易与售后规则_2026年版.md",
+  "document_id": "platform_rules_2026",
+  "knowledge_year": 2026,
+  "policy_authority": "user_defined_platform_simulation",
+  "chunk_size": 500,
+  "chunk_overlap": 60,
+  "length_unit": "unicode_characters",
+  "separators": [
+    "\n\n",
+    "\n",
+    "。",
+    "！",
+    "？",
+    "；",
+    "，",
+    " ",
+    ""
+  ],
+  "queries_per_chunk": 6,
+  "event_timezone": "Asia/Shanghai",
+  "user_confirmed_return_days": 70,
+  "user_confirmed_refund_days_after_return": 70,
+  "query_count_overrides": {
+    "platform_rules_2026-a014-p01-b556267c72": 22,
+    "platform_rules_2026-a043-p01-35f65f0841": 30
+  },
+  "enrichment_prompt_path": "../../prompts/enrich_chunk.md"
+}

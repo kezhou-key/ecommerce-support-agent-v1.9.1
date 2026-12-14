@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "model_id": "BAAI/bge-reranker-base",
+  "local_model_path": "models/bge-reranker-base",
+  "manifest_path": "model_manifest.json",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "batch_size": 8,
+  "max_length": 512,
+  "candidate_limit": 10,
+  "top_k": 3,
+  "rrf_k": 60,
+  "dense_weight": 0.75,
+  "bm25_weight": 0.25,
+  "minimum_relevance_logit": null,
+  "document_format_version": "activity_factual_summary_rule_text_v3",
+  "query_context_version": "scoped_ecommerce_activity_context_v1",
+  "activity_query_prefix": "电商优惠活动规则咨询：",
+  "score_semantics": "raw_logit_for_ranking; sigmoid_is_not_calibrated_probability"
+}

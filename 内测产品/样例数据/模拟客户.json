@@ -1,0 +1,32 @@
+[
+  {
+    "id": "u_jack",
+    "name": "jack",
+    "display_name": "Jack",
+    "avatar": "J",
+    "city": "上海",
+    "phone": "138****2601",
+    "address": "上海市 浦东新区 科苑路 88号 测试收货点",
+    "tier": "金卡会员"
+  },
+  {
+    "id": "u_tom",
+    "name": "tom",
+    "display_name": "Tom",
+    "avatar": "T",
+    "city": "杭州",
+    "phone": "139****7316",
+    "address": "浙江省 杭州市 余杭区 文一西路 168号 测试收货点",
+    "tier": "银卡会员"
+  },
+  {
+    "id": "u_mary",
+    "name": "mary",
+    "display_name": "Mary",
+    "avatar": "M",
+    "city": "成都",
+    "phone": "137****0928",
+    "address": "四川省 成都市 高新区 天府三街 66号 测试收货点",
+    "tier": "金卡会员"
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "version": "2.3",
+  "date": "2026-11-17",
+  "counts": {
+    "train": {
+      "refund_progress": 168,
+      "return_consult": 191,
+      "logistics": 172,
+      "promo_1111": 158,
+      "transfer_human": 181,
+      "chitchat": 167
+    },
+    "dev": {
+      "refund_progress": 27,
+      "return_consult": 33,
+      "logistics": 29,
+      "promo_1111": 24,
+      "transfer_human": 28,
+      "chitchat": 33
+    },
+    "test": {
+      "refund_progress": 80,
+      "return_consult": 81,
+      "logistics": 81,
+      "promo_1111": 80,
+      "transfer_human": 82,
+      "chitchat": 70
+    }
+  },
+  "total_test_scenarios": 530,
+  "system_scenarios": {
+    "information_missing": 12,
+    "out_of_scope": 20,
+    "multi_intent": 8,
+    "context": 10,
+    "complaint_oos_boundary": 6
+  },
+  "source": "新增测试首条来自用户手动反馈；其余投诉补充为构造样本；不作为独立验收",
+  "validation": "规范化文本去重通过；近似文本清单仅供复核，未证明语义独立；未双人标注",
+  "new_train_count": 1037,
+  "dev_count": 174,
+  "classifier_test_count": 474,
+  "system_test_count": 56,
+  "train_relabels": 17,
+  "train_quarantined": 16,
+  "dev_relabels": 2,
+  "dev_migrated_to_system": 6,
+  "similarity_review_count": 0,
+  "sha256": {
+    "intent_dev.md": "43e722be17de1102bd8900802c9237c3186ed8931e083a9831298b2756e25900",
+    "intent_test.md": "424abee0f788ad6738a805e210b819f61b55036fbf76d22fd49c6a90a4591ab2",
+    "intent_train.md": "4fbdddc95d504f5965b83e86aad91aa9257c65d82dc9d6ed648da075c7073109"
+  },
+  "input_format": "canonical Markdown tables; no JSONL inputs for training/evaluation",
+  "training_round": 3,
+  "test_role": "regression_after_test_informed_training_data_design",
+  "test_used_to_design_training_data": true,
+  "independent_acceptance": false,
+  "previous_train_sha256": "b79c142a78784d292c007b0cfd6255967fc848f74649b41fa0e65fec6bf414fc",
+  "informed_by_report": "2026-11-17_第03次测试.md",
+  "dev_augmentation": {
+    "original": 114,
+    "added": 48,
+    "long": 36,
+    "boundary": 12
+  },
+  "input_policy": {
+    "version": "3.0",
+    "max_length": 256,
+    "overflow_strategy": "head_tail",
+    "padding": "dynamic"
+  },
+  "previous_dev_sha256": "b923f81f2ec1a80f16db75364d83a5fe3360e3ab78d43989558fbdfbfb44b8dc",
+  "pending_training": {
+    "added_train": 60,
+    "added_dev": 12,
+    "weights_unchanged": true,
+    "current_weights_training_round": 3,
+    "reason": "手动测试发现隐含投诉漏转；补充当前投诉与非投诉情绪反例"
+  },
+  "augmentation_before_complaint": {
+    "added": 228,
+    "short": 144,
+    "long_full": 72,
+    "long_overflow": 12,
+    "per_label": {
+      "return_consult": 38,
+      "transfer_human": 38,
+      "promo_1111": 38,
+      "refund_progress": 38,
+      "logistics": 38,
+      "chitchat": 38
+    },
+    "direct_normalized_overlap": 0,
+    "near_duplicate_count": 0,
+    "near_duplicate_threshold": 0.85,
+    "double_reviewed": false
+  },
+  "augmentation": {
+    "added": 60,
+    "per_label": {
+      "transfer_human": 36,
+      "return_consult": 6,
+      "logistics": 5,
+      "refund_progress": 4,
+      "promo_1111": 4,
+      "chitchat": 5
+    },
+    "double_reviewed": false,
+    "status": "pending_training"
+  }
+}

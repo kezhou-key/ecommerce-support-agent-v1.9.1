@@ -1,0 +1,25 @@
+{
+  "model_id": "BAAI/bge-small-zh-v1.5",
+  "local_model_path": "models/bge-small-zh-v1.5",
+  "dimension": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "encoding_mode": "symmetric_query_to_query_activity_alias_v1_without_instruction",
+  "max_length": 512,
+  "batch_size": 32,
+  "cpu_threads": 4,
+  "expected_query_count": 404,
+  "queries_path": "data/queries.jsonl",
+  "chunks_path": "data/chunks.enriched.jsonl",
+  "smoke_cases_path": "data/retrieval_smoke.json",
+  "reuse_existing_vectors": false,
+  "minimum_reused_queries": 0,
+  "input_normalization": {
+    "version": "activity-alias-v1",
+    "code_sha256": "03f899b0c0aeed208ac099a01b857da72bd25e92f0426d6adc42d26ee5b03d34",
+    "operations": [
+      "Unicode NFKC",
+      "double11/double12 activity alias canonicalization"
+    ]
+  }
+}

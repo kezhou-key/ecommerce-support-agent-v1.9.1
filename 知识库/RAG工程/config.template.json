@@ -1,0 +1,47 @@
+{
+  "source_path": "电商平台交易与售后规则_2026年版.md",
+  "document_id": "platform_rules_2026",
+  "knowledge_year": 2026,
+  "policy_authority": "user_defined_platform_simulation",
+  "chunk_size": 500,
+  "chunk_overlap": 60,
+  "length_unit": "unicode_characters",
+  "separators": [
+    "\n\n",
+    "\n",
+    "。",
+    "！",
+    "？",
+    "；",
+    "，",
+    " ",
+    ""
+  ],
+  "queries_per_chunk": 6,
+  "event_timezone": "Asia/Shanghai",
+  "user_confirmed_return_days": 70,
+  "user_confirmed_refund_days_after_return": 70,
+  "query_count_overrides": {
+    "platform_rules_2026-a014-p01-b556267c72": 22,
+    "platform_rules_2026-a043-p01-35f65f0841": 30,
+    "double12_rules_2026-a001-p01-74fdcb5b12": 9,
+    "double12_rules_2026-a002-p01-3bae451ca7": 8,
+    "double12_rules_2026-a003-p01-64f42b3338": 9,
+    "double12_rules_2026-a004-p01-a59364adc4": 12,
+    "double12_rules_2026-a005-p01-4affea796c": 10,
+    "double12_rules_2026-a006-p01-2b6281d661": 10
+  },
+  "dataset_mode": "multi_document",
+  "datasets": [
+    {
+      "document_id": "platform_rules_2026",
+      "dataset_directory": "文档数据集/platform_rules_2026",
+      "source_path": "电商平台交易与售后规则_2026年版.md"
+    },
+    {
+      "document_id": "double12_rules_2026",
+      "dataset_directory": "文档数据集/double12_2026",
+      "source_path": "双12活动.md"
+    }
+  ]
+}

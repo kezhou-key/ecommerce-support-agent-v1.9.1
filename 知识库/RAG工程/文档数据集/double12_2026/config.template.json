@@ -1,0 +1,48 @@
+{
+  "source_path": "双12活动.md",
+  "document_id": "double12_rules_2026",
+  "knowledge_year": 2026,
+  "policy_authority": "user_defined_platform_simulation",
+  "chunk_size": 500,
+  "chunk_overlap": 60,
+  "length_unit": "unicode_characters",
+  "separators": [
+    "\n\n",
+    "\n",
+    "。",
+    "！",
+    "？",
+    "；",
+    "，",
+    " ",
+    ""
+  ],
+  "queries_per_chunk": 6,
+  "event_timezone": "Asia/Shanghai",
+  "activity_id": "double12_2026",
+  "activity_label": "双12",
+  "document_type": "campaign",
+  "activity_article_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "temporal_scope": "campaign_double12_2026",
+  "enrichment_prompt_path": "prompts/enrich_chunk.md",
+  "query_count_overrides": {
+    "double12_rules_2026-a001-p01-74fdcb5b12": 9,
+    "double12_rules_2026-a002-p01-3bae451ca7": 8,
+    "double12_rules_2026-a003-p01-64f42b3338": 9,
+    "double12_rules_2026-a004-p01-a59364adc4": 12,
+    "double12_rules_2026-a005-p01-4affea796c": 10,
+    "double12_rules_2026-a006-p01-2b6281d661": 10
+  }
+}

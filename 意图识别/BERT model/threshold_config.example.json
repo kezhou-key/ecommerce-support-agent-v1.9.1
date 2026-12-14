@@ -1,0 +1,9 @@
+{
+  "status": "unselected",
+  "selected_on": "dev",
+  "dev_sha256": "先在dev完成阈值选择后填写实际SHA256",
+  "model_id": "baseline-v1或实际模型标识",
+  "model_fingerprint": {},
+  "threshold": null,
+  "note": "仅为格式示例，不能直接用于验收。固定模型后在dev选择阈值，填写模型权重文件名到SHA256的映射，将status设为locked。BERT同时需要6类完整概率的校准评估。"
+}

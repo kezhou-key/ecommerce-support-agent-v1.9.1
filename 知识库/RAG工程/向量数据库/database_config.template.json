@@ -1,0 +1,9 @@
+{
+  "database": "qdrant_local",
+  "storage_directory": "storage",
+  "collection_prefix": "ecommerce_rules_queries",
+  "dimension": 512,
+  "expected_vectors": 404,
+  "distance": "Cosine",
+  "embedding_directory": "向量化"
+}

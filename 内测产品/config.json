@@ -1,0 +1,12 @@
+{
+  "host": "127.0.0.1",
+  "port": 8890,
+  "intent_model_root": "../意图识别/BERT model",
+  "rag_root": "../知识库/RAG工程",
+  "knowledge_source": "../知识库/电商平台交易与售后规则_2026年版.md",
+  "knowledge_sources": [
+    "../知识库/电商平台交易与售后规则_2026年版.md",
+    "../知识库/双12活动.md"
+  ],
+  "value_case_directory": "data/exports"
+}
